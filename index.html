@@ -653,7 +653,6 @@ html[data-theme="light"] .block { background: #ffffff; color: #0d1c14; }
   color: var(--text-dim);
 }
 .contact__list a { font-weight: 600; word-break: break-word; }
-.contact__list a[data-placeholder="true"] { color: var(--text-dim); font-style: italic; font-weight: 500; }
 
 /* ---------------- Footer ---------------- */
 .footer { border-top: 1px solid var(--border); background: var(--bg-alt); }
@@ -758,7 +757,6 @@ html[data-theme="light"] .orbit {
 
       <nav class="nav" id="nav" aria-label="Navegação principal">
         <a href="#sobre" data-i18n="nav.about">Sobre</a>
-        <a href="#experiencia" data-i18n="nav.exp">Experiência</a>
         <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
         <a href="#projetos" data-i18n="nav.projects">Projetos</a>
         <a href="#formacao" data-i18n="nav.edu">Formação</a>
@@ -886,9 +884,9 @@ html[data-theme="light"] .orbit {
           </div>
           <div class="about__col">
             <p data-i18n="about.p3">
-              Venho da rotina de faturamento e logística, emitindo documentos fiscais, conferindo canhotos e atendendo
-              motoristas em escala noturna. É um trabalho em que um número errado custa caro — e é essa conferência
-              metódica que levo para o código.
+              Tenho interesse por infraestrutura: entender como servidores, redes e sistemas conversam entre si
+              é o que me levou de volta para a programação. Estudo de forma constante e aplico cada conceito
+              em projetos próprios, sempre documentando o que construo.
             </p>
             <p data-i18n="about.p4">
               Também tenho interesse em infraestrutura: entender como servidores, redes e sistemas conversam é o que
@@ -900,32 +898,6 @@ html[data-theme="light"] .orbit {
     </section>
 
     <!-- ===================== EXPERIÊNCIA ===================== -->
-    <section class="section section--alt" id="experiencia">
-      <div class="container">
-        <h2 class="section__title" data-i18n="exp.title">Experiência</h2>
-        <p class="section__lead" data-i18n="exp.lead">Antes da tecnologia, aprendi na prática a trabalhar com processos, prazos e pessoas.</p>
-
-        <ol class="timeline">
-          <li class="timeline__item">
-            <div class="timeline__head">
-              <h3 data-i18n="exp.job1.role">Assistente de Faturamento (Gestão de Liberação)</h3>
-              <span class="timeline__date" data-i18n="exp.job1.date">Rofe Distribuidora · Araguaína/TO</span>
-            </div>
-            <p data-i18n="exp.job1.desc">
-              Emissão de documentos fiscais (NFS, CT-e e MDF-e), baixa de canhotos, conferência e assinatura de checklists,
-              suporte e atendimento a motoristas e apoio às rotinas administrativas do setor. Escala 12x36 noturna.
-            </p>
-            <ul class="tags">
-              <li data-i18n="exp.job1.t1">Documentos fiscais</li>
-              <li data-i18n="exp.job1.t2">Conferência de dados</li>
-              <li data-i18n="exp.job1.t3">Atendimento</li>
-              <li>12x36 noturna</li>
-            </ul>
-          </li>
-        </ol>
-      </div>
-    </section>
-
     <!-- ===================== HABILIDADES ===================== -->
     <section class="section" id="habilidades">
       <div class="container">
@@ -997,11 +969,11 @@ html[data-theme="light"] .orbit {
           </li>
           <li>
             <span class="contact__label">GitHub</span>
-            <a href="#" data-placeholder="true" data-i18n="contact.github.ph" title="Preencher com seu usuário">[usuário do GitHub]</a>
+            <a href="https://github.com/Gabriel-Soares-code" target="_blank" rel="noopener">Gabriel-Soares-code</a>
           </li>
           <li>
             <span class="contact__label">LinkedIn</span>
-            <a href="#" data-placeholder="true" data-i18n="contact.linkedin.ph" title="Preencher com seu perfil">[seu perfil]</a>
+            <a href="https://www.linkedin.com/in/gabriel-s-" target="_blank" rel="noopener">in/gabriel-s-</a>
           </li>
         </ul>
       </div>
@@ -1041,7 +1013,6 @@ const SKILLS = [
   { pt: "Git e GitHub",                    en: "Git & GitHub",                    level: "studying" },
   { pt: "Lógica de programação",           en: "Programming logic",               level: "projects" },
   { pt: "Redes de computadores",           en: "Computer networks",               level: "college"  },
-  { pt: "Documentos fiscais (NFS, CT-e, MDF-e)", en: "Fiscal documents (NFS, CT-e, MDF-e)", level: "work" },
   { pt: "Pacote Office e planilhas",       en: "Office suite & spreadsheets",     level: "work" },
   { pt: "VS Code",                         en: "VS Code",                         level: "work" }
 ];
@@ -1130,7 +1101,6 @@ const PROJECTS = [
 
 const I18N = {
   "nav.about":     { pt: "Sobre",        en: "About" },
-  "nav.exp":       { pt: "Experiência",  en: "Experience" },
   "nav.skills":    { pt: "Habilidades",  en: "Skills" },
   "nav.projects":  { pt: "Projetos",     en: "Projects" },
   "nav.edu":       { pt: "Formação",     en: "Education" },
@@ -1159,22 +1129,10 @@ const I18N = {
                      en: "My name is Gabriel Soares Parrião. I study Software Engineering at Estácio (online) and I'm working through a back-end development track of over 100 steps, covering Node.js, Express, REST APIs, WebSockets, authentication and web application security." },
   "about.p2":      { pt: "Minha base vem de baixo: lógica de programação, redes de computadores e o funcionamento de HTTP, DNS e TCP/IP. Gosto de entender o que acontece entre a requisição sair e a resposta voltar — não só fazer o framework rodar.",
                      en: "My foundation goes deep: programming logic, computer networks and how HTTP, DNS and TCP/IP work. I like understanding what happens between a request leaving and a response coming back — not just making the framework run." },
-  "about.p3":      { pt: "Venho da rotina de faturamento e logística, emitindo documentos fiscais, conferindo canhotos e atendendo motoristas em escala noturna. É um trabalho em que um número errado custa caro — e é essa conferência metódica que levo para o código.",
-                     en: "I come from an invoicing and logistics routine: issuing fiscal documents, checking delivery receipts and assisting drivers on night shifts. It's work where a wrong number is expensive — and that methodical checking is what I bring to code." },
+  "about.p3":      { pt: "Tenho interesse por infraestrutura: entender como servidores, redes e sistemas conversam entre si é o que me levou de volta para a programação. Estudo de forma constante e aplico cada conceito em projetos próprios, sempre documentando o que construo.",
+                     en: "I'm drawn to infrastructure: understanding how servers, networks and systems talk to each other is what brought me back to programming. I study consistently and apply each concept in my own projects, always documenting what I build." },
   "about.p4":      { pt: "Também tenho interesse em infraestrutura: entender como servidores, redes e sistemas conversam é o que me levou de volta para a programação.",
                      en: "I'm also drawn to infrastructure: understanding how servers, networks and systems talk to each other is what brought me back to programming." },
-
-  "exp.title":     { pt: "Experiência", en: "Experience" },
-  "exp.lead":      { pt: "Antes da tecnologia, aprendi na prática a trabalhar com processos, prazos e pessoas.",
-                     en: "Before technology, I learned on the job how to work with processes, deadlines and people." },
-  "exp.job1.role": { pt: "Assistente de Faturamento (Gestão de Liberação)",
-                     en: "Billing Assistant (Dispatch Department)" },
-  "exp.job1.date": { pt: "Rofe Distribuidora · Araguaína/TO", en: "Rofe Distribuidora · Araguaína/TO, Brazil" },
-  "exp.job1.desc": { pt: "Emissão de documentos fiscais (NFS, CT-e e MDF-e), baixa de canhotos, conferência e assinatura de checklists, suporte e atendimento a motoristas e apoio às rotinas administrativas do setor. Escala 12x36 noturna.",
-                     en: "Issuing fiscal documents (NFS, CT-e and MDF-e), clearing delivery receipts, checking and signing off checklists, supporting drivers and assisting the department's administrative routines. 12x36 night shift." },
-  "exp.job1.t1":   { pt: "Documentos fiscais", en: "Fiscal documents" },
-  "exp.job1.t2":   { pt: "Conferência de dados", en: "Data checking" },
-  "exp.job1.t3":   { pt: "Atendimento", en: "Customer service" },
 
   "orbit.hint":    { pt: "arraste para girar", en: "drag to rotate" },
   "orbit.use":     { pt: "uso em projetos", en: "used in projects" },
@@ -1214,8 +1172,6 @@ const I18N = {
   "contact.lead":  { pt: "Estou disponível para estágio em desenvolvimento back-end. O jeito mais rápido de falar comigo é pelo e-mail.",
                      en: "I'm available for a back-end development internship. The fastest way to reach me is by e-mail." },
   "contact.email": { pt: "E-mail", en: "E-mail" },
-  "contact.github.ph":   { pt: "[usuário do GitHub]", en: "[GitHub username]" },
-  "contact.linkedin.ph": { pt: "[seu perfil]", en: "[your profile]" },
   "footer.note":   { pt: "Feito do zero com HTML, CSS e JavaScript — sem frameworks.",
                      en: "Built from scratch with HTML, CSS and JavaScript — no frameworks." },
   "footer.top":    { pt: "Voltar ao topo ↑", en: "Back to top ↑" }
